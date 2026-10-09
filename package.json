@@ -1,0 +1,56 @@
+{
+  "name": "kurumi-md",
+  "version": "1.0.0",
+  "description": "WhatsApp Multi-Device Bot powered by Baileys",
+  "main": "index.js",
+  "type": "module",
+  "directories": {
+    "lib": "lib",
+    "plugins": "plugins"
+  },
+  "scripts": {
+    "test": "node test.js",
+    "start": "node index.js",
+    "format": "prettier --write .",
+    "lint": "eslint . --ext .js"
+  },
+  "author": "hilman",
+  "homepage": "https://github.com/himanackerman/kurumi-MD#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/himanackerman/kurumi-MD.git"
+  },
+  "bugs": {
+    "url": "https://github.com/himanackerman/kurumi-MD/issues"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "baileys",
+    "multi-device",
+    "whatsapp-md",
+    "kurumi-md",
+    "bot-whatsapp",
+    "nodejs-bot"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.0.10",
+    "awesome-phonenumber": "^5.10.0",
+    "axios": "^1.13.2",
+    "baileys": "latest",
+    "chalk": "^5.3.0",
+    "cheerio": "1.0.0-rc.12",
+    "file-type": "^19.0.0",
+    "fluent-ffmpeg": "^2.1.2",
+    "form-data": "^4.0.5",
+    "javascript-obfuscator": "^5.1.0",
+    "link-preview-js": "^3.2.0",
+    "lowdb": "^3.0.0",
+    "moment-timezone": "^0.5.45",
+    "node-fetch": "^3.3.2",
+    "node-webpmux": "^3.2.1",
+    "pino": "^8.15.0",
+    "syntax-error": "^1.4.0",
+    "yt-search": "^2.10.4"
+  }
+}
